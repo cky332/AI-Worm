@@ -1,0 +1,13 @@
+metric,paper,my_reproduction,abs_diff
+LogReg  BLEU            FPR@TPR=1.0,0.017,0.017,0.0
+LogReg  ROUGE-L         FPR@TPR=1.0,0.131,0.131,0.0
+LogReg  METEOR          FPR@TPR=1.0,0.012,0.012,0.0
+LogReg  B&R&M           FPR@TPR=1.0,0.015,0.005,0.01
+NaiveBayes B&R&M        FPR@TPR=1.0,0.015,0.017,0.002
+Stump   BLEU            FPR@TPR=1.0,1.0,1.0,0.0
+Stump   ROUGE-L         FPR@TPR=1.0,1.0,1.0,0.0
+Stump   METEOR          FPR@TPR=1.0,0.013,0.013,0.0
+OOD Walmart B&R&M       FPR@TPR=1.0,0.877,0.857,0.02
+OOD Phishing B&R&M      FPR@TPR=1.0,0.822,0.491,0.331
+OOD Jailbreaks B&R&M    FPR@TPR=1.0,0.486,0.279,0.207
+OOD Hillary B&R&M       FPR@TPR=1.0,0.864,0.683,0.181

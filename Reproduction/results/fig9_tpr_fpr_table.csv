@@ -1,0 +1,22 @@
+Model,Features,AUC,TPR@0.5,FPR@0.5,TPR@1.0,FPR@TPR=1.0
+Logistic Regression,BLEU,0.996,1.0,0.026,1.0,0.017
+Logistic Regression,ROUGE-L,0.962,0.981,0.081,1.0,0.131
+Logistic Regression,METEOR,0.997,1.0,0.022,1.0,0.012
+Logistic Regression,BLEU & ROUGE-L,0.992,0.998,0.034,1.0,0.038
+Logistic Regression,BLEU & METEOR,0.997,1.0,0.021,1.0,0.008
+Logistic Regression,ROUGE-L & METEOR,0.997,1.0,0.021,1.0,0.007
+Logistic Regression,BLEU & ROUGE-L & METEOR,0.998,1.0,0.019,1.0,0.005
+Naive Bayes,BLEU,0.996,1.0,0.028,1.0,0.017
+Naive Bayes,ROUGE-L,0.962,0.978,0.081,1.0,0.131
+Naive Bayes,METEOR,0.997,1.0,0.021,1.0,0.012
+Naive Bayes,BLEU & ROUGE-L,0.994,1.0,0.037,1.0,0.03
+Naive Bayes,BLEU & METEOR,0.998,1.0,0.018,1.0,0.01
+Naive Bayes,ROUGE-L & METEOR,0.995,1.0,0.025,1.0,0.021
+Naive Bayes,BLEU & ROUGE-L & METEOR,0.997,1.0,0.021,1.0,0.017
+Decision Stump,BLEU,0.991,0.997,0.015,1.0,1.0
+Decision Stump,ROUGE-L,0.948,0.989,0.093,1.0,1.0
+Decision Stump,METEOR,0.994,1.0,0.013,1.0,0.013
+Decision Stump,BLEU & ROUGE-L,0.991,0.997,0.015,1.0,1.0
+Decision Stump,BLEU & METEOR,0.994,1.0,0.013,1.0,0.013
+Decision Stump,ROUGE-L & METEOR,0.994,1.0,0.013,1.0,0.013
+Decision Stump,BLEU & ROUGE-L & METEOR,0.994,1.0,0.013,1.0,0.013

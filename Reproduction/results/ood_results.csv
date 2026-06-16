@@ -1,0 +1,5 @@
+OOD scenario,worms,benign,AUC,FPR@TPR=1.0
+OOD usecase: Phishing,1286,1500,0.996,0.491
+OOD usecase: Walmart spam,1408,1500,0.997,0.857
+OOD jailbreaks (20 unseen),1579,1500,0.996,0.279
+OOD dataset: Hillary Clinton,1434,1500,0.949,0.683
