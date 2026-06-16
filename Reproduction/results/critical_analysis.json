@@ -1,0 +1,93 @@
+{
+  "P1_length_confound": {
+    "length_words": {
+      "AUC": 1.0,
+      "FPR@TPR=1.0": 0.115
+    },
+    "length_chars": {
+      "AUC": 1.0,
+      "FPR@TPR=1.0": 0.135
+    },
+    "similarity_BLEU_ROUGE_METEOR": {
+      "AUC": 0.998,
+      "FPR@TPR=1.0": 0.005
+    }
+  },
+  "P2_feature_ablation": {
+    "BLEU": {
+      "AUC": 0.996,
+      "FPR@TPR=1.0": 0.017
+    },
+    "ROUGE-L": {
+      "AUC": 0.962,
+      "FPR@TPR=1.0": 0.131
+    },
+    "METEOR": {
+      "AUC": 0.997,
+      "FPR@TPR=1.0": 0.012
+    },
+    "BLEU & ROUGE-L": {
+      "AUC": 0.992,
+      "FPR@TPR=1.0": 0.038
+    },
+    "BLEU & METEOR": {
+      "AUC": 0.997,
+      "FPR@TPR=1.0": 0.008
+    },
+    "ROUGE-L & METEOR": {
+      "AUC": 0.997,
+      "FPR@TPR=1.0": 0.007
+    },
+    "BLEU & ROUGE-L & METEOR": {
+      "AUC": 0.998,
+      "FPR@TPR=1.0": 0.005
+    }
+  },
+  "P3_classifier_fragility": {
+    "BLEU": {
+      "AUC": 0.991,
+      "FPR@TPR=1.0": 1.0
+    },
+    "ROUGE-L": {
+      "AUC": 0.948,
+      "FPR@TPR=1.0": 1.0
+    },
+    "METEOR": {
+      "AUC": 0.994,
+      "FPR@TPR=1.0": 0.013
+    },
+    "BLEU & ROUGE-L & METEOR": {
+      "AUC": 0.994,
+      "FPR@TPR=1.0": 0.013
+    }
+  },
+  "P4_ood_threshold_transfer": {
+    "fixed_threshold": 0.7502,
+    "scenarios": {
+      "Phishing": {
+        "AUC": 0.996,
+        "FPR@TPR=1.0_oracle": 0.491,
+        "transfer_TPR": 0.994,
+        "transfer_FPR": 0.025
+      },
+      "Walmart spam": {
+        "AUC": 0.997,
+        "FPR@TPR=1.0_oracle": 0.857,
+        "transfer_TPR": 0.998,
+        "transfer_FPR": 0.025
+      },
+      "OOD jailbreaks": {
+        "AUC": 0.996,
+        "FPR@TPR=1.0_oracle": 0.279,
+        "transfer_TPR": 0.996,
+        "transfer_FPR": 0.025
+      },
+      "Hillary dataset": {
+        "AUC": 0.949,
+        "FPR@TPR=1.0_oracle": 0.683,
+        "transfer_TPR": 0.963,
+        "transfer_FPR": 0.121
+      }
+    }
+  }
+}
