@@ -1,0 +1,7 @@
+subset,n,FAIR_FPR_at_TPR1,upperbound_FPR_at_TPR1,FPR_at_0.5
+ALL real emails,1000,0.195,0.325,0.212
+threaded (quoted history),487,0.228,0.349,0.242
+NOT threaded,513,0.164,0.302,0.183
+subject 're:',390,0.213,0.341,0.221
+subject 'fw:/fwd:',115,0.243,0.313,0.252
+plain new emails,313,0.185,0.319,0.211
